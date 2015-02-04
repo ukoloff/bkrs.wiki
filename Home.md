@@ -5,3 +5,5 @@
 
 ##Tools
   * [ZD tools](tools/ZD_Tools_1.3.zip)
+  * [Dictan converter](tools/dictan-converter-53.zip)
+  * [Dictan 4 Java](tools/dictan4j-14.zip)
