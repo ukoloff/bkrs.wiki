@@ -8,4 +8,5 @@
   * [Dictan converter](tools/dictan-converter-53.zip)
   * [Dictan 4 Java](tools/dictan4j-14.zip)
 
-##[Home](..)
+##Home
+  * [Go!](..)
